@@ -1,0 +1,39 @@
+{
+  "name": "golf-range-league",
+  "version": "1.0.0",
+  "description": "Range League: gamified range-practice PWA prototype (XP, levels, streaks, trust tiers, CSV import). Local-only demo.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p . && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "shots": "node scripts/shots.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bfinley-hub/golf-range-league.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/bfinley-hub/golf-range-league/issues"
+  },
+  "homepage": "https://github.com/bfinley-hub/golf-range-league#readme",
+  "dependencies": {
+    "idb-keyval": "^6.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "playwright": "^1.65.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}
